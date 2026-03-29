@@ -1,0 +1,14 @@
+{
+  "best_model": "Naive Bayes + TF-IDF",
+  "models": {
+    "Naive Bayes + TF-IDF": {
+      "accuracy": 1.0
+    },
+    "Logistic Regression + TF-IDF": {
+      "accuracy": 1.0
+    },
+    "Linear SVM + TF-IDF": {
+      "accuracy": 1.0
+    }
+  }
+}
